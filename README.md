@@ -1,4 +1,4 @@
-# Arbigent(Arbiter-Agent): An AI Agent Testing Framework for Modern Applications
+# SentinelQA-AI-Enterprise-AI-Test-Automation-Quality-Engineering-Platform
 <img width="2668" height="1132" alt="arbigent-banner-optimized" src="https://github.com/user-attachments/assets/546c36ed-45fe-4ac2-a918-c7b0e7261f41" />
 
 
